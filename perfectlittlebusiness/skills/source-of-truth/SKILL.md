@@ -52,7 +52,7 @@ Not filled in yet: {titles of the empty sections}.
 ### 4. Tell the user
 In a few plain lines:
 - It's saved to `brain/source-of-truth.md`, and how many sections it holds.
-- Which sections are still empty, each with the step that fills it: Business at a glance (`business-today`), Ideal client (`avatar-profile`), Problem and promise and Your offers (`offer-architect`), What makes you different (`what-makes-you-different`), Values and convictions (`conviction-map`), Brand (`brand-style-guide`), Your story (`your-story`), Goals and vision (`goals-and-vision`), Sales path (`sales-path`), Marketing plan (`marketing-plan`). Website and Authority Directory fills from Website Copy or the Directory Dossier, which open in HQ after a short call with the Perfect Little Business team.
+- Which sections are still empty, each with the step that fills it: Business at a glance (`business-today`), Ideal client (`avatar-profile`), Problem and promise and Your offers (`offer-architect`), What makes you different (`what-makes-you-different`), Values and convictions (`conviction-map`), Brand (`brand-style-guide`), Your story (`your-story`), Goals and vision (`goals-and-vision`), Sales path (`sales-path`), Marketing plan (`marketing-plan`), How your business runs (`operational-bottlenecks`). Website and Authority Directory fills from Website Copy or the Directory Dossier, which open in HQ after a short call with the Perfect Little Business team.
 - Offer to start the first empty one.
 
 ## Fallback: the plan isn't switched on in HQ

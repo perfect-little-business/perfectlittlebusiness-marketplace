@@ -22,7 +22,7 @@ Execute in this exact order:
 ### Step 1: Read Core Files
 
 1. Read `CLAUDE.md` from the project root. If it says this folder belongs to one business inside a larger setup and the brain lives in the folder above, read `../CLAUDE.md` too, and read the brain from `../brain/` in the steps below instead of looking for `brain/` here.
-2. Read every `.md` file at the top level of `brain/`. Depending on which planning steps the user has run, that can include source-of-truth.md, business-today.md, avatar-profile.md, offer-architecture.md, convictions.md, what-makes-you-different.md, brand-style-guide.md, your-story.md, goals-and-vision.md, sales-path.md, marketing-plan.md, plus learnings.md, decisions.md and wins.md.
+2. Read every `.md` file at the top level of `brain/`. Depending on which planning steps the user has run, that can include source-of-truth.md, business-today.md, avatar-profile.md, offer-architecture.md, convictions.md, what-makes-you-different.md, brand-style-guide.md, your-story.md, goals-and-vision.md, sales-path.md, marketing-plan.md, operations.md, plus learnings.md, decisions.md and wins.md.
 3. Note (but don't read every file in) voice-samples/, reference/, templates/, inspiration/, dossiers/. Just note what's there.
 4. If `loop/insights.md` exists, read it and count the notes that haven't been dealt with yet.
 
@@ -62,7 +62,7 @@ Ready to work. What are we focused on today?
 ```
 
 Rules for the HQ lines:
-- **Your plan in HQ:** "Next to fill" is the first empty section in the plan's order, skipping Website and Authority Directory (that one opens in HQ after a short call with the Perfect Little Business team). Name the step that fills it: business-today, avatar-profile, offer-architect, what-makes-you-different, conviction-map, brand-style-guide, your-story, goals-and-vision, sales-path or marketing-plan. When every section is filled, say so.
+- **Your plan in HQ:** "Next to fill" is the first empty section in the plan's order, skipping Website and Authority Directory (that one opens in HQ after a short call with the Perfect Little Business team). Name the step that fills it: business-today, avatar-profile, offer-architect, what-makes-you-different, conviction-map, brand-style-guide, your-story, goals-and-vision, sales-path, marketing-plan or operational-bottlenecks. When every section is filled, say so.
 - **This quarter:** leave the line out when Goals and vision is empty. If the plan says Goals and Vision is due for a new quarter, say that instead: "A new quarter: time to set this quarter's goals (goals-and-vision)."
 - **This week's content:** if the calendar is empty, say "Nothing planned this week" and, when Marketing plan is empty, add "(marketing-plan fills your calendar)".
 - If the HQ tools weren't available, replace the three HQ lines with one: "**HQ:** not connected. Sign in to your Perfect Little Business connection to bring your plan into every session."

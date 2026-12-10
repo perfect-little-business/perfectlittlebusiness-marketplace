@@ -2,7 +2,7 @@
 
 The Perfect Little Business plugin is the infrastructure layer of your AI Operating System, installed in Claude (Cowork), Claude Code and Codex. It is also your way into Perfect Little Business HQ from your own AI: every planning step in HQ runs here too, and either way the result lands on your business plan in HQ.
 
-Install it once. You get your AIOS Brain (the `brain/` folder), ten planning steps that save to your plan in HQ, the Source of Truth, twenty-eight working skills in all, the voice-qa gate, three protective hooks, and the self-improvement loop that makes every session smarter than the last.
+Install it once. You get your AIOS Brain (the `brain/` folder), eleven planning steps that save to your plan in HQ, the Source of Truth, thirty working skills in all, the voice-qa gate, three protective hooks, and the self-improvement loop that makes every session smarter than the last.
 
 This is the operating system. Your AIOS Brain populates inside it.
 
@@ -24,6 +24,7 @@ The same steps as in Perfect Little Business HQ, in the same order. Each one fet
 - `/goals-and-vision`: Goals and Vision. The next 12 months and this quarter's goal. Run it again each quarter.
 - `/sales-path`: Your Sales Path. How a stranger becomes a paying client, and the numbers it needs.
 - `/marketing-plan`: Marketing Plan. Where your marketing energy goes this quarter. Saving it fills your content calendar in HQ.
+- `/operational-bottlenecks`: Operational Bottlenecks. How your business really runs week to week: where your time goes, the work that repeats, and where money and impact get stuck. Your Agentic Plan in HQ builds your AI team from it.
 
 Website Copy and the Directory Dossier stay in HQ. They open there after a short call with the Perfect Little Business team.
 
@@ -60,6 +61,7 @@ Website Copy and the Directory Dossier stay in HQ. They open there after a short
 
 ### The voice-qa gate
 - `/voice-qa`: Checks any draft against your brand voice rules and the universal "sounds like AI" tells before it ships. The Dossier runs it automatically; you can also run it on anything.
+- `/voice-review`: Once a week, shows how much of each draft you kept and suggests voice rules from the changes you keep making. The numbers land on your Voice Review page in HQ.
 
 ### Three Protective Hooks
 
@@ -84,6 +86,7 @@ brain/
 ├── goals-and-vision.md         where it's going, this quarter
 ├── sales-path.md               how a stranger becomes a client
 ├── marketing-plan.md           where marketing energy goes
+├── operations.md               how the business runs week to week
 ├── learnings.md                what you've discovered (grows session by session)
 ├── decisions.md                decisions made, with rationale
 ├── wins.md                     what's working
@@ -142,7 +145,7 @@ The infrastructure is running. Your plan is what you build next.
 
 Run your planning steps in order, here or in HQ, whichever suits you:
 
-`/business-today` → `/avatar-profile` → `/offer-architect` → `/conviction-map` → `/what-makes-you-different` → `/brand-style-guide` → `/your-story` → `/goals-and-vision` → `/sales-path` → `/marketing-plan`
+`/business-today` → `/avatar-profile` → `/offer-architect` → `/conviction-map` → `/what-makes-you-different` → `/brand-style-guide` → `/your-story` → `/goals-and-vision` → `/sales-path` → `/marketing-plan` → `/operational-bottlenecks`
 
 Each one asks before it saves, then saves to your business plan in HQ and to your `brain/` folder. `/start` tells you which one is next.
 

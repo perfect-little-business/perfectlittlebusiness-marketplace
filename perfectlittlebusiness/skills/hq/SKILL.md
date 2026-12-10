@@ -31,7 +31,7 @@ A short briefing, then a choice:
 ## 3. Run what they choose
 
 ### A planning step
-Match their words to a stage key from HQ: business_today, avatar_profile, offer_architect, conviction_map, what_makes_you_different, brand_style_guide, your_story, goals_and_vision, sales_path, marketing_plan, website_copy, directory_dossier.
+Match their words to a stage key from HQ: business_today, avatar_profile, offer_architect, conviction_map, what_makes_you_different, brand_style_guide, your_story, goals_and_vision, sales_path, marketing_plan, operational_bottlenecks, website_copy, directory_dossier.
 1. **Fetch it.** Call `get_stage_prompt` with the stage key. It returns the opening message, the step's full instructions (wrapped in everything HQ already knows about them), how to save it, and where to keep their copy. If it says the step opens after a short call with the Perfect Little Business team, tell them that, give them the link it gives, and stop.
 2. **Add what's only on this computer.** Read `CLAUDE.md` and the file named under "Keeping a copy", if they exist. HQ's text already holds everything they've finished in HQ, so use these only for what it doesn't have. Never ask for anything either one already holds.
 3. **Run it.** Operate exactly as the returned instructions say. Open with the opening message, word for word. One question at a time. Don't add, skip, reorder or summarize away anything they specify. When the final document is ready, show it as a clean document; the completion protocol's output markers are for the HQ app's screen, so leave them out.

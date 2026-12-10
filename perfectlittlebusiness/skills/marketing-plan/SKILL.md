@@ -41,4 +41,4 @@ If they'd rather not save it to HQ, offer to keep just the local copy. If HQ ref
 Call it "your plan in Perfect Little Business HQ" or "HQ", and "your Perfect Little Business connection". Never use technical names for the connection.
 
 ## Scope
-Run only this step. This is the last planning step. When they draft content, `draft-social` works from this calendar. The planning steps, in order: business-today, avatar-profile, offer-architect, conviction-map, what-makes-you-different, brand-style-guide, your-story, goals-and-vision, sales-path, marketing-plan. For anything else, point the user to the right one and come back.
+Run only this step. The next step is `operational-bottlenecks`. When they draft content, `draft-social` works from this calendar. The planning steps, in order: business-today, avatar-profile, offer-architect, conviction-map, what-makes-you-different, brand-style-guide, your-story, goals-and-vision, sales-path, marketing-plan, operational-bottlenecks. For anything else, point the user to the right one and come back.
