@@ -5,6 +5,18 @@
 // explicit "false positive, proceed" instruction (option B from the V1 spec —
 // flag and ask, never silently rephrase, never hard-block without escape).
 
+const fs = require('fs');
+const path = require('path');
+
+function optedOut(dir) {
+  for (;;) {
+    if (fs.existsSync(path.join(dir, '.claude', 'language-guard-off'))) return true;
+    const up = path.dirname(dir);
+    if (up === dir) return false;
+    dir = up;
+  }
+}
+
 let input = '';
 process.stdin.on('data', (chunk) => { input += chunk; });
 process.stdin.on('end', () => {
@@ -45,6 +57,14 @@ process.stdin.on('end', () => {
     if (filePath.includes(ex)) process.exit(0);
   }
 
+  // A folder can opt out: an empty file at .claude/language-guard-off in the
+  // folder being written to, or any folder above it, turns this guard off for
+  // everything inside. Made for folders holding somebody else's approved copy,
+  // which follows their voice rules, not these.
+  if (filePath && optedOut(path.dirname(path.resolve(data.cwd || process.cwd(), filePath)))) {
+    process.exit(0);
+  }
+
   // Skip code-only files where this language is structural, not voice.
   if (/\.(js|ts|tsx|jsx|py|sh|json|yaml|yml|lock|toml|ini|env)$/i.test(filePath)) {
     process.exit(0);
@@ -56,8 +76,8 @@ process.stdin.on('end', () => {
   const phrases = [
     { phrase: 'hustle',          reason: 'frames work as grind — contradicts calm-authority posture.' },
     { phrase: 'hustling',        reason: 'frames work as grind — contradicts calm-authority posture.' },
-    { phrase: 'grindset',        reason: 'hustle-culture language — contradicts The Prize Never Chases.' },
-    { phrase: 'rise and grind',  reason: 'hustle-culture language — contradicts The Prize Never Chases.' },
+    { phrase: 'grindset',        reason: 'hustle-culture language — contradicts calm-authority posture.' },
+    { phrase: 'rise and grind',  reason: 'hustle-culture language — contradicts calm-authority posture.' },
     { phrase: 'crush it',        reason: 'bro-energy — incompatible with PLB voice.' },
     { phrase: 'crushing it',     reason: 'bro-energy — incompatible with PLB voice.' },
     { phrase: 'killing it',      reason: 'bro-energy — incompatible with PLB voice.' },
@@ -116,6 +136,8 @@ process.stdin.on('end', () => {
   lines.push('  2. False positive (quoting a source, defining what to avoid, etc.)?');
   lines.push('     Tell Claude: "language guard false positive, proceed."');
   lines.push('  3. Cancel the write: tell Claude "cancel."');
+  lines.push("  4. Writing in someone else's approved voice? Ask the user first. On their yes, add an");
+  lines.push('     empty file at .claude/language-guard-off in that folder to turn this off there.');
   lines.push('');
   lines.push('This is a guard, not a censor. You always have the override.');
 
